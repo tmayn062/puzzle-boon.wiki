@@ -1,5 +1,5 @@
-Welcome to the puzzle-blast wiki!
-## Project Description and Requirements
+Welcome to the puzzle-boon wiki!
+## Project Description
 
 I'd like to create a jigsaw puzzle assistant.  It will use three photos:
 *     whole image (from the box)
